@@ -1,0 +1,1 @@
+import React from 'react';const ClubForm = () => {return (<div className="form-section"><h2>Club Specifications</h2><input type="text" placeholder="Club Type" /></div>);};export default ClubForm;

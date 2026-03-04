@@ -1,0 +1,1 @@
+import React from 'react';const MeasurementsForm = () => {return (<div className="form-section"><h2>Launch Monitor Measurements</h2><input type="text" placeholder="Measurement Data" /></div>);};export default MeasurementsForm;

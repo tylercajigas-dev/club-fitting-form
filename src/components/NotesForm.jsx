@@ -1,0 +1,1 @@
+import React from 'react';const NotesForm = () => {return (<div className="form-section"><h2>Notes and Recommendations</h2><textarea placeholder="Your notes here..." /></div>);};export default NotesForm;

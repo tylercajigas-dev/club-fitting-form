@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Styles */
+.app {max-width: 600px;margin: auto;padding: 1rem;}.form-section {margin: 1rem 0;}

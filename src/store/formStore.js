@@ -1,0 +1,1 @@
+import create from 'zustand';const useFormStore = create((set) => ({customer: {},club: {},measurements: {},notes: {},setCustomer: (customer) => set({customer}),setClub: (club) => set({club}),setMeasurements: (measurements) => set({measurements}),setNotes: (notes) => set({notes}),}));export default useFormStore;

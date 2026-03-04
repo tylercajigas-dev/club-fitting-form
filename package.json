@@ -1,0 +1,1 @@
+{"name": "club-fitting-form","version": "1.0.0","private": true,"scripts": {"dev": "vite","build": "vite build","serve": "vite preview"},"dependencies": {"react": "^17.0.0","react-dom": "^17.0.0","@vitejs/plugin-react": "^1.3.0","zustand": "^3.5.10","jspdf": "^2.5.1"},"devDependencies": {"vite": "^2.6.4","tailwindcss": "^2.2.19"}}

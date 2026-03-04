@@ -1,0 +1,1 @@
+import React from 'react';const CustomerForm = () => {return (<div className="form-section"><h2>Customer Information</h2><input type="text" placeholder="Customer Name" /></div>);};export default CustomerForm;

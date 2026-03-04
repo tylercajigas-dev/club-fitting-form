@@ -1,0 +1,1 @@
+import Airtable from 'airtable';const base = new Airtable({apiKey: process.env.API_KEY}).base(process.env.API_URL);export const fetchRecords = async () => {return await base('your_table_name').select().firstPage();};
